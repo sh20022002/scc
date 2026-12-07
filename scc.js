@@ -8,7 +8,7 @@ const fs = require('fs');
  * Main function to read the file, parse the data, and calculate the SCCs.
  */
 function main() {
-    fs.readFile('scc\\edge.txt', 'utf-8', (err, data) => {
+    fs.readFile(require('path').join(__dirname, 'edge.txt'), 'utf-8', (err, data) => {
         if (err) {
             console.error(err);
             return;

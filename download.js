@@ -16,7 +16,7 @@ https.get(url, (res) => {
         console.log(data);
 
         // Optionally, save the data to a file
-        fs.writeFile('edge.txt', data, (err) => {
+        fs.writeFile(require('path').join(__dirname, 'edge.txt'), data, (err) => {
             if (err) throw err;
             console.log('File has been saved!');
         });
